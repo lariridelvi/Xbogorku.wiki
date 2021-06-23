@@ -1,0 +1,5 @@
+![](https://github.com/lariridelvi/Xbogorku/blob/master/image_wiki/Login.PNG)
+![](https://github.com/lariridelvi/Xbogorku/blob/master/image_wiki/Register.PNG)
+![](https://github.com/lariridelvi/Xbogorku/blob/master/image_wiki/Forgot.PNG)
+![](https://github.com/lariridelvi/Xbogorku/blob/master/image_wiki/Profil.PNG)
+![](https://github.com/lariridelvi/Xbogorku/blob/master/image_wiki/Destinasi.PNG)
